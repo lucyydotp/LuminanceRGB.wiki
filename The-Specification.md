@@ -2,3 +2,4 @@ The specification is designed to be lightweight and resource-friendly, transferr
 
 Device communication can be established any way that a string message can be sent and received (_custom communication coming soon™_), this is implemented natively using a COM port. See the Serial Protocol page for more info.
 
+Please note that devices _must_ be able to store their state value in some kind of non-volatile memory like EEPROM!
