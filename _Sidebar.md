@@ -1,0 +1,8 @@
+- Getting Started
+- The Specification
+  - Device-Endpoint Architecture
+  - LED States
+  - Serial Protocol
+    - Message 0
+    - Message 1
+    - Message 2
