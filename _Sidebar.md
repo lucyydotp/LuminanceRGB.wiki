@@ -2,7 +2,4 @@
 - [The Specification](https://github.com/SamPoulton/LuminanceRGB/wiki/The-Specification)
   - [Host-Device-Endpoint Architecture](https://github.com/SamPoulton/LuminanceRGB/wiki/Host-Device-Endpoint-Architecture)
   - [LED States](https://github.com/SamPoulton/LuminanceRGB/wiki/Endpoint-States)
-  - Serial Protocol
-    - Message 0
-    - Message 1
-    - Message 2
+  - [Serial Protocol](https://github.com/SamPoulton/LuminanceRGB/wiki/Serial-Protocol)
