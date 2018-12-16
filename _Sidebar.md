@@ -1,7 +1,7 @@
 - Getting Started
 - [The Specification](https://github.com/SamPoulton/LuminanceRGB/wiki/The-Specification)
   - [Host-Device-Endpoint Architecture](https://github.com/SamPoulton/LuminanceRGB/wiki/Host-Device-Endpoint-Architecture)
-  - LED States
+  - [LED States](https://github.com/SamPoulton/LuminanceRGB/wiki/Endpoint-States)
   - Serial Protocol
     - Message 0
     - Message 1
