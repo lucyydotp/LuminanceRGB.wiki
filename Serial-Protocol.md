@@ -1,12 +1,13 @@
 The serial protocol that Luminance uses has a simple syntax and is immensely easy to implement.
 Data is sent as a code, which finishes with a semicolon.
 
-`0;`, `1;`, and `210FFFFFF;` are all valid codes. 
+`00;`, `1;`, and `210FFFFFF;` are all valid codes. 
 
 The first digit corresponds to the 'type' of message being sent. These types are:
 
 ### Type 0: Initialisation
-Type 0 is used to ensure that the device connected is in fact using the Luminance protocol and isn't another device. The message sent should be `0;`, with no extra information. The response should always be `OK;`.
+Type 0 is used to ensure that the device connected is in fact using the Luminance protocol and isn't another device, and is also used to get a device name. 
+The message sent should be either `00;` or `01;`, with no extra information. If the message is `00;`, then the response should be `OK;`, and if it's `01;`, then the device will return its name, for example `Test Device;`.
 
 ### Type 1: Get Endpoints
 Type 1 is used by the host to retrieve the list of endpoints attached to a device. The message sent should be `1;`, with no extra information. The type of data returned by the device varies a lot. Here's an example response:
