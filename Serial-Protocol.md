@@ -1,4 +1,6 @@
 The serial protocol that Luminance uses has a simple syntax and is immensely easy to implement.
+Data is sent at 9600 baud with no kind of flow control. This prevents devices, particularly Arduinos, from resetting immediately when written to for the first time
+
 Data is sent as a code, which finishes with a semicolon.
 
 `00;`, `1;`, and `210FFFFFF;` are all valid codes. 
