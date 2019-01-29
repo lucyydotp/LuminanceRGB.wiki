@@ -17,3 +17,12 @@ Milliseconds it takes for hue to increase/decrease by 1 = 255 - speed
 
 X = endpoint index
 HH, hh, SS, VV, PP = hue 1, hue 2, saturation, value, speed
+
+### Addressable gradient, code 2 (WIP)
+Addressable gradient is for strips of addressable LEDs, similar to gradient, but the gradient is in "waves" between LEDs.
+#### Code format:
+22**XHHhhSSVVPPDD**;
+
+X = endpoint index
+HH, hh, SS, VV, PP = hue 1, hue 2, saturation, value, speed, density
+(TODO: how to calculate speed and density)
