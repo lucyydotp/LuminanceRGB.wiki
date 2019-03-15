@@ -3,3 +3,4 @@
   - [Host-Device-Endpoint Architecture](https://github.com/SamPoulton/LuminanceRGB/wiki/Host-Device-Endpoint-Architecture)
   - [LED States](https://github.com/SamPoulton/LuminanceRGB/wiki/Endpoint-States)
   - [Serial Protocol](https://github.com/SamPoulton/LuminanceRGB/wiki/Serial-Protocol)
+    - [Example Communication](https://github.com/SamPoulton/LuminanceRGB/wiki/Example-Communication)
