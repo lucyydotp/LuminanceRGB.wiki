@@ -17,4 +17,4 @@ This is used to get details on all available endpoints and their current states.
 ```c#
 // get the information
   1;
-# Header 1&0&0&FF&FF&FF,Header 2&1&1&0&FF&FF&FA&1;
+# Header 1&0&0&0&&FF&FF&FF,Header 2&1&0&1&0&FF&FF&FA&1;
